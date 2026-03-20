@@ -1,0 +1,150 @@
+﻿onet_soc_2019_code,onet_soc_2019_title,n_isco08_matches,n_ksco_matches,n_rows,is_isco_ambiguous,is_ksco_ambiguous,has_unmatched_ksco
+11-1011.03,Chief Sustainability Officers,3,2,3,True,True,False
+11-3013.01,Security Managers,7,11,14,True,True,False
+11-3031.01,Treasurers and Controllers,2,2,2,True,True,False
+11-3031.03,Investment Fund Managers,7,11,14,True,True,False
+11-3051.01,Quality Control Systems Managers,1,2,2,False,True,False
+11-3051.02,Geothermal Production Managers,1,2,2,False,True,False
+11-3051.03,Biofuels Production Managers,1,2,2,False,True,False
+11-3051.04,Biomass Power Plant Managers,1,2,2,False,True,False
+11-3051.06,Hydroelectric Production Managers,1,2,2,False,True,False
+11-3071.04,Supply Chain Managers,7,11,14,True,True,False
+11-9041.01,Biofuels/Biodiesel Technology and Product Development Managers,1,1,1,False,False,False
+11-9121.01,Clinical Research Coordinators,1,1,1,False,False,False
+11-9121.02,Water Resource Specialists,1,1,1,False,False,False
+11-9179.01,Fitness and Wellness Coordinators,1,1,1,False,False,False
+11-9179.02,Spa Managers,10,25,27,True,True,False
+11-9199.01,Regulatory Affairs Managers,7,11,14,True,True,False
+11-9199.02,Compliance Managers,7,11,14,True,True,False
+11-9199.08,Loss Prevention Managers,7,11,14,True,True,False
+11-9199.09,Wind Energy Operations Managers,7,11,14,True,True,False
+11-9199.10,Wind Energy Development Managers,7,11,14,True,True,False
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,7,11,14,True,True,False
+13-1041.01,Environmental Compliance Inspectors,3,2,4,True,True,False
+13-1041.03,Equal Opportunity Representatives and Officers,3,2,4,True,True,False
+13-1041.04,Government Property Inspectors and Investigators,3,2,4,True,True,False
+13-1041.06,Coroners,3,2,4,True,True,False
+13-1041.07,Regulatory Affairs Specialists,3,2,4,True,True,False
+13-1041.08,Customs Brokers,2,4,4,True,True,False
+13-1081.01,Logistics Engineers,1,1,1,False,False,False
+13-1081.02,Logistics Analysts,1,1,1,False,False,False
+13-1161.01,Search Marketing Strategists,2,3,3,True,True,False
+13-1199.04,Business Continuity Planners,2,4,4,True,True,False
+13-1199.05,Sustainability Specialists,2,4,4,True,True,False
+13-1199.06,Online Merchants,2,4,4,True,True,False
+13-1199.07,Security Management Specialists,2,4,4,True,True,False
+13-2099.01,Financial Quantitative Analysts,1,3,3,False,True,False
+13-2099.04,"Fraud Examiners, Investigators and Analysts",1,3,3,False,True,False
+15-1211.01,Health Informatics Specialists,1,1,1,False,False,False
+15-1241.01,Telecommunications Engineering Specialists,1,1,1,False,False,False
+15-1243.01,Data Warehousing Specialists,2,3,3,True,True,False
+15-1255.01,Video Game Designers,2,3,3,True,True,False
+15-1299.01,Web Administrators,2,3,3,True,True,False
+15-1299.02,Geographic Information Systems Technologists and Technicians,2,3,6,True,True,False
+15-1299.03,Document Management Specialists,2,3,3,True,True,False
+15-1299.04,Penetration Testers,0,0,1,False,False,True
+15-1299.05,Information Security Engineers,0,0,1,False,False,True
+15-1299.06,Digital Forensics Analysts,0,0,1,False,False,True
+15-1299.07,Blockchain Engineers,0,0,1,False,False,True
+15-1299.08,Computer Systems Engineers/Architects,2,3,3,True,True,False
+15-1299.09,Information Technology Project Managers,2,3,3,True,True,False
+15-2041.01,Biostatisticians,1,3,3,False,True,False
+15-2051.01,Business Intelligence Analysts,2,3,3,True,True,False
+15-2051.02,Clinical Data Managers,1,3,3,False,True,False
+15-2099.01,Bioinformatics Technicians,1,2,2,False,True,False
+17-1022.01,Geodetic Surveyors,1,1,1,False,False,False
+17-2051.01,Transportation Engineers,1,2,2,False,True,False
+17-2051.02,Water/Wastewater Engineers,1,1,1,False,False,False
+17-2072.01,Radio Frequency Identification Device Specialists,2,4,4,True,True,False
+17-2111.02,Fire-Prevention and Protection Engineers,1,7,7,False,True,False
+17-2112.01,Human Factors Engineers and Ergonomists,1,2,2,False,True,False
+17-2112.02,Validation Engineers,1,7,7,False,True,False
+17-2112.03,Manufacturing Engineers,1,7,7,False,True,False
+17-2141.01,Fuel Cell Engineers,1,1,1,False,False,False
+17-2141.02,Automotive Engineers,1,1,1,False,False,False
+17-2199.03,"Energy Engineers, Except Wind and Solar",1,7,7,False,True,False
+17-2199.05,Mechatronics Engineers,1,7,7,False,True,False
+17-2199.06,Microsystems Engineers,1,7,7,False,True,False
+17-2199.07,Photonics Engineers,1,7,7,False,True,False
+17-2199.08,Robotics Engineers,1,7,7,False,True,False
+17-2199.09,Nanosystems Engineers,1,7,7,False,True,False
+17-2199.10,Wind Energy Engineers,1,7,7,False,True,False
+17-2199.11,Solar Energy Systems Engineers,1,7,7,False,True,False
+17-3024.01,Robotics Technicians,2,2,2,True,True,False
+17-3026.01,Nanotechnology Engineering Technologists and Technicians,4,11,24,True,True,False
+17-3027.01,Automotive Engineering Technicians,1,1,1,False,False,False
+17-3029.01,Non-Destructive Testing Specialists,4,11,12,True,True,False
+17-3029.08,Photonics Technicians,4,11,12,True,True,False
+19-1029.01,Bioinformatics Scientists,1,1,1,False,False,False
+19-1029.02,Molecular and Cellular Biologists,1,1,1,False,False,False
+19-1029.03,Geneticists,1,1,1,False,False,False
+19-1029.04,Biologists,0,0,1,False,False,True
+19-1031.02,Range Managers,1,2,2,False,True,False
+19-1031.03,Park Naturalists,1,2,2,False,True,False
+19-2041.01,Climate Change Policy Analysts,1,2,2,False,True,False
+19-2041.02,Environmental Restoration Planners,1,2,2,False,True,False
+19-2041.03,Industrial Ecologists,1,2,2,False,True,False
+19-2099.01,Remote Sensing Scientists and Technologists,1,0,1,False,False,True
+19-3011.01,Environmental Economists,1,1,1,False,False,False
+19-3039.02,Neuropsychologists,1,2,2,False,True,False
+19-3039.03,Clinical Neuropsychologists,1,2,2,False,True,False
+19-3099.01,Transportation Planners,2,3,3,True,True,False
+19-4012.01,Precision Agriculture Technicians,2,9,10,True,True,False
+19-4051.02,Nuclear Monitoring Technicians,1,9,9,False,True,False
+19-4099.01,Quality Control Analysts,2,9,10,True,True,False
+19-4099.03,Remote Sensing Technicians,2,9,10,True,True,False
+25-2059.01,Adapted Physical Education Specialists,1,1,1,False,False,False
+27-2012.03,Media Programming Directors,1,1,1,False,False,False
+27-2012.04,Talent Directors,1,1,1,False,False,False
+27-2012.05,Media Technical Directors/Managers,1,1,1,False,False,False
+27-3043.05,"Poets, Lyricists and Creative Writers",2,5,5,True,True,False
+29-1071.01,Anesthesiologist Assistants,1,1,1,False,False,False
+29-1122.01,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",1,2,2,False,True,False
+29-1129.01,Art Therapists,1,2,2,False,True,False
+29-1129.02,Music Therapists,1,2,2,False,True,False
+29-1141.01,Acute Care Nurses,1,2,2,False,True,False
+29-1141.02,Advanced Practice Psychiatric Nurses,1,2,2,False,True,False
+29-1141.03,Critical Care Nurses,1,2,2,False,True,False
+29-1141.04,Clinical Nurse Specialists,1,2,2,False,True,False
+29-1229.01,Allergists and Immunologists,2,3,3,True,True,False
+29-1229.02,Hospitalists,2,3,3,True,True,False
+29-1229.03,Urologists,2,3,3,True,True,False
+29-1229.04,Physical Medicine and Rehabilitation Physicians,2,3,3,True,True,False
+29-1229.05,Preventive Medicine Physicians,2,3,3,True,True,False
+29-1229.06,Sports Medicine Physicians,2,3,3,True,True,False
+29-1299.01,Naturopathic Physicians,3,3,4,True,True,False
+29-1299.02,Orthoptists,3,3,4,True,True,False
+29-2011.01,Cytogenetic Technologists,1,1,1,False,False,False
+29-2011.02,Cytotechnologists,1,1,1,False,False,False
+29-2011.04,Histotechnologists,1,1,1,False,False,False
+29-2012.01,Histology Technicians,1,1,1,False,False,False
+29-2099.01,Neurodiagnostic Technologists,1,2,2,False,True,False
+29-2099.05,Ophthalmic Medical Technologists,1,2,2,False,True,False
+29-2099.08,Patient Representatives,1,1,1,False,False,False
+29-9099.01,Midwives,3,4,4,True,True,False
+31-9099.01,Speech-Language Pathology Assistants,2,3,3,True,True,False
+31-9099.02,Endoscopy Technicians,2,3,3,True,True,False
+33-3021.02,Police Identification and Records Officers,1,1,1,False,False,False
+33-3021.06,Intelligence Analysts,1,1,1,False,False,False
+33-3051.04,Customs and Border Protection Officers,1,1,1,False,False,False
+33-9099.02,Retail Loss Prevention Specialists,1,1,1,False,False,False
+35-3023.01,Baristas,1,2,2,False,True,False
+39-9011.01,Nannies,1,4,4,False,True,False
+41-4011.07,Solar Sales Representatives and Assessors,3,4,5,True,True,False
+43-5011.01,Freight Forwarders,2,3,4,True,True,False
+47-1011.03,Solar Energy Installation Managers,2,3,3,True,True,False
+47-2152.04,Solar Thermal Installers and Technicians,1,2,2,False,True,False
+47-4011.01,Energy Auditors,2,4,4,True,True,False
+47-4099.03,Weatherization Installers and Technicians,1,2,2,False,True,False
+49-9099.01,Geothermal Technicians,1,2,2,False,True,False
+51-8013.03,Biomass Plant Technicians,2,4,4,True,True,False
+51-8013.04,Hydroelectric Plant Technicians,2,4,4,True,True,False
+51-8099.01,Biofuels Processing Technicians,2,4,4,True,True,False
+51-9071.06,Gem and Diamond Workers,1,1,1,False,False,False
+51-9195.03,"Stone Cutters and Carvers, Manufacturing",6,10,11,True,True,False
+51-9195.04,"Glass Blowers, Molders, Benders, and Finishers",6,10,11,True,True,False
+51-9195.05,"Potters, Manufacturing",6,10,11,True,True,False
+53-1042.01,Recycling Coordinators,1,1,1,False,False,False
+53-6051.01,Aviation Inspectors,1,2,2,False,True,False
+53-6051.07,"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation",1,2,2,False,True,False
+53-7062.04,Recycling and Reclamation Workers,1,1,1,False,False,False
